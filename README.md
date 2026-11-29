@@ -1,68 +1,27 @@
-<div align="center">
+# João Alexandre Kirst
 
-# 👋 Olá, eu sou o João Alexandre Kirst
+Desenvolvedor de software com experiência em desenvolvimento e manutenção de aplicações web, do banco de dados à interface. Trabalho com PHP e Laravel, JavaScript e React com TypeScript, e Java com Spring Boot. Também tenho experiência com TOTVS Fluig.
 
-### Desenvolvedor de Software · PHP & Laravel · JavaScript & React · Java · TOTVS Fluig
+- **Portfólio:** [joaokirst.com.br](https://joaokirst.com.br/)
+- **LinkedIn:** [linkedin.com/in/joaokirst](https://www.linkedin.com/in/joaokirst/)
 
-Construo sistemas web de ponta a ponta: API, banco de dados e interface.
+## Tecnologias
 
-[![Portfólio](https://img.shields.io/badge/Portfólio-joaokirst.com.br-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://joaokirst.com.br/)
-[![GitHub](https://img.shields.io/badge/GitHub-joaoalexandre2-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/joaoalexandre2)
+- **Backend:** PHP, Laravel, Java, Spring Boot, APIs REST
+- **Frontend:** JavaScript, TypeScript, React, Vite, Tailwind CSS
+- **Banco de dados:** SQL, PostgreSQL, SQLite
+- **Testes e qualidade:** PHPUnit, Vitest, Playwright, Laravel Pint
+- **Ferramentas:** Git, GitHub, GitHub Actions, Docker, TOTVS Fluig
 
-</div>
+## Projetos em destaque
 
----
-
-## 🛠️ Tecnologias
-
-**Backend**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
-**Frontend**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-**Ferramentas**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![PHPUnit](https://img.shields.io/badge/PHPUnit-366488?style=for-the-badge&logo=php&logoColor=white)
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-
-Também trabalho com **TOTVS Fluig**.
-
-## 🚗 Projeto em destaque: MyCar
-
-Sistema de gestão para oficina mecânica, com clientes, veículos, ordens de serviço e manutenções.
-
-```mermaid
-flowchart LR
-    U([👤 Usuário]) --> F[⚛️ React + TypeScript]
-    F -- "HTTP + token" --> A[🐘 API Laravel]
-    A --> D[(🗄️ Banco de dados)]
-```
-
-| | Repositório | O que tem |
+| Projeto | Stack | O que demonstra |
 |---|---|---|
-| 🐘 **API** | [mycar](https://github.com/joaoalexandre2/mycar) | Laravel 12, autenticação por token, CRUD completo, testes automatizados |
-| ⚛️ **Frontend** | [mycar_frontend](https://github.com/joaoalexandre2/mycar_frontend) | React 19, TypeScript, Tailwind, rotas protegidas, paginação, testes com Vitest |
+| [**MyCar**](https://github.com/joaoalexandre2/mycar) (API) | Laravel 12, SQLite, PHPUnit | Plataforma de gestão de veículos e frotas com quatro perfis de conta, autenticação por token, controle de acesso e testes automatizados. CI com Pint e testes. |
+| [**MyCar Frontend**](https://github.com/joaoalexandre2/mycar_frontend) | React 19, TypeScript, Vite, Tailwind | Interface do MyCar com rotas protegidas, testes unitários com Vitest e testes de ponta a ponta com Playwright. CI com lint, testes, build e e2e. |
+| [**Backend Hotels API**](https://github.com/joaoalexandre2/backend-hotels-api) | Spring Boot 3, Java 17, PostgreSQL | API REST em camadas para hotéis e quartos, com autenticação por sessão, validação, tratamento de erros e upload de imagens. |
+| [**Admin Hotels**](https://github.com/joaoalexandre2/admin-hotes) | React 19, TypeScript, React Query | Painel administrativo para o CRUD de hotéis e quartos, consumindo a API acima. |
 
-## 🏨 Hotels: API + painel administrativo
+## Contato
 
-| | Repositório | O que tem |
-|---|---|---|
-| ☕ **API** | [backend-hotels-api](https://github.com/joaoalexandre2/backend-hotels-api) | Spring Boot, arquitetura em camadas, JPA, paginação, Docker |
-| ⚛️ **Painel** | [admin-hotes](https://github.com/joaoalexandre2/admin-hotes) | React 19, TypeScript, React Query, CRUD de hotéis e quartos |
-
-## 📫 Contato
-
-Veja meu portfólio em **[joaokirst.com.br](https://joaokirst.com.br/)**.
-
+Veja meu [portfólio](https://joaokirst.com.br/) ou entre em contato pelo [LinkedIn](https://www.linkedin.com/in/joaokirst/).
